@@ -1,0 +1,10 @@
+{
+  "_comment": "Sample access.json. Replace OWNER_USER_ID with your Telegram user_id (numeric). Add group chat IDs under 'groups' to receive group messages — requireMention:true means the bot only responds when @mentioned; false means every group message flows through.",
+  "dmPolicy": "allowlist",
+  "allowFrom": ["OWNER_USER_ID"],
+  "groups": {
+    "-1001234567890": { "requireMention": false, "note": "example group — replace with real chat_id or delete" }
+  },
+  "unknownDmReply": "Hi — I'm an internal assistant. I'm not set up for ad-hoc direct conversations. Please route any questions through my owner.",
+  "notifyOwnerOnUnknownDm": true
+}

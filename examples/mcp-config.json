@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "telegram": {
+      "command": "bun",
+      "args": ["/absolute/path/to/telegram-mcp/server.ts"],
+      "env": {
+        "TELEGRAM_STATE_DIR": "/absolute/path/to/home/.claude/channels/telegram-myagent"
+      }
+    }
+  }
+}
